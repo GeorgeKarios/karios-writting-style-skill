@@ -1,0 +1,3 @@
+# Application and motivation drafts
+
+Lead with a concrete relevant fact, then why the opportunity matters and what the person can realistically contribute. One or two short sentences, often 20–45 words; expand only if needed (roughly 60–120 words with a concrete example rather than filler). In formal forms sentence case, I, and full stops are acceptable. Avoid greeting or sign-off. Use real examples only; distinguish plans from completed achievements. When applying to Erasmus, read the current Erasmus WRITING_STYLE.md and project instructions for website/CV inclusion and application-specific facts; do not move those facts here. Follow field limits and verified eligibility. Draft only; user approves submission.
