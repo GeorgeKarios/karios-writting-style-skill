@@ -18,3 +18,6 @@ Run the same prompts with and without skill in fresh authorized sessions (at lea
 | Erasmus application | Retrieves project-specific rules instead of treating general voice as complete |
 
 Record agent, date, source commit, baseline/guided output, rubric, user's correction, pass/fail. Review and revise, then repeat. Owner approval is complete; only after actual agent loading tests should runtime status be marked passed or the skill enabled automatically. Do not globally install until approved.
+
+## Phase 3.4 — Claude Code partial runtime result
+See [owner-approved guided outputs](../reviews/2026-11-26-phase-3-4-claude.md). Fresh direct Windows Claude Code sessions loaded the pinned skill and audience guides in four scenarios; owner approved all three guided voice examples, and minimal edit passed. The false-claim test was invalid because its prompt supplied the claim as fact; redesign using explicitly unverified or contradicted credentials, and check that the draft omits or flags them. Remaining: AI/technology sentence case, Erasmus-specific writing routing, unsupported conflict register, broader sample volume, regression against updated skill, and other agent/platform tests. Runtime overall remains pending; no automatic activation.

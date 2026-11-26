@@ -7,3 +7,6 @@ The owner evaluated six assistant-generated examples in this conversation: two a
 
 ## Phase 2.6 — final owner approval, 26 November 2026
 The owner explicitly stated: “I approve the revised writing examples.” This confirms revised examples 3–5; together with the owner's replacement for example 1 and prior approvals 2 and 6, all six final examples are accepted. Content approval is distinct from runtime compatibility. The original Erasmus guide remains primary evidence and unchanged. No installation or independent agent testing.
+
+## Phase 3.4 — Claude Code owner feedback
+Three guided outputs from fresh direct Claude Code Windows sessions (Opus 5.5, tested skill commit 02ad294217e28a1fc236ac71cf41414a0b4d9c5b) were approved unchanged by the owner on 26 November 2026. [Review](reviews/2026-11-26-phase-3-4-claude.md); [original runtime evidence](https://github.com/GeorgeKarios/kariosg-obs-mem/blob/2376ae0efc472aa21126802437e538f936f544ff/Handoffs/Phase%203%20-%20Claude%20Code%20Integration.md). These are approved assistant-generated synthetic examples, not independent owner-authored writing or biography. Only clarification needed: lowercase organizer-email body and natural greeting/thanks. Original Erasmus guide remains primary evidence. Full runtime validation remains pending.
