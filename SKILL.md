@@ -5,7 +5,7 @@ description: "Use when drafting or lightly revising a message, email, motivation
 
 # My writing style
 
-**Status:** Owner-approved writing preferences and six reviewed Phase 2 examples plus three owner-approved Claude guided examples; plus two approved Codex guided examples and one close with correction; partial runtime validation on Windows Claude Code and Codex, broader validation pending. Approved for task-specific drafting; no global installation before runtime tests. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
+**Status:** Owner-approved writing preferences and six approved Phase 2 examples plus three owner-approved Claude guided examples and three approved Codex examples (two unchanged, one corrected and explicitly approved); partial runtime validation on Windows Claude Code and Codex, broader validation pending. Approved for task-specific drafting; no global installation before runtime tests. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
 
 ## Principle
 Sound like a real person saying something specific. Use simple, concrete language, a short direct opening, and a reason when one is useful. Preserve the user's facts and wording rather than polishing into generic corporate prose. Avoid unnecessary diminutives or self-minimizing qualifiers (e.g. small web apps when the user prefers web apps); do not exaggerate scale, omit a material qualification, or change facts without authorization.

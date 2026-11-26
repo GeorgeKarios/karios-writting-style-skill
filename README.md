@@ -11,4 +11,4 @@ Status: owner-approved content. All six final examples accepted (two unchanged, 
 
 Phase 3.4: [three Claude guided examples approved by owner](reviews/2026-11-26-phase-3-4-claude.md); fresh Windows Claude Code loading and minimal-edit tests passed on the previous pinned revision. Broader runtime coverage and updated-revision regression pending.
 
-Phase 3.3: [Codex guided writing review](reviews/2026-11-26-phase-3-3-codex.md): two approved, one close with a minimal correction proposed. Core loading, organizer regression and false-claim handling verified per handoff; two blocked writing pairs and wider validation pending.
+Phase 3.3: [Codex guided writing review](reviews/2026-11-26-phase-3-3-codex.md): three final examples approved (two unchanged, one after minimal correction). Core loading, organizer regression and false-claim handling verified per handoff; two blocked writing pairs and wider validation pending.
