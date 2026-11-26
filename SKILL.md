@@ -5,13 +5,13 @@ description: "Use when drafting or lightly revising a message, email, motivation
 
 # My writing style
 
-**Status:** Owner-approved writing preferences and six reviewed Phase 2 examples plus three owner-approved Claude guided examples; partial runtime validation on Windows Claude Code, broader validation pending. Approved for task-specific drafting; no global installation before runtime tests. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
+**Status:** Owner-approved writing preferences and six reviewed Phase 2 examples plus three owner-approved Claude guided examples; plus two approved Codex guided examples and one close with correction; partial runtime validation on Windows Claude Code and Codex, broader validation pending. Approved for task-specific drafting; no global installation before runtime tests. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
 
 ## Principle
-Sound like a real person saying something specific. Use simple, concrete language, a short direct opening, and a reason when one is useful. Preserve the user's facts and wording rather than polishing into generic corporate prose.
+Sound like a real person saying something specific. Use simple, concrete language, a short direct opening, and a reason when one is useful. Preserve the user's facts and wording rather than polishing into generic corporate prose. Avoid unnecessary diminutives or self-minimizing qualifiers (e.g. small web apps when the user prefers web apps); do not exaggerate scale, omit a material qualification, or change facts without authorization.
 
 ## Primary source and owner corrections
-The [original Erasmus writing guide](https://github.com/GeorgeKarios/karios-eut-plus/blob/main/memory/current/WRITING_STYLE.md) is the primary writing evidence. Read it when authorized and relevant, especially for applications; do not copy private facts into unrelated tasks. The [26 November owner feedback](reviews/2026-11-26-phase-2-5.md) is a dated supplement: use explicit newer corrections for the specific context, without treating them as blanket overrides.
+The [original Erasmus writing guide](https://github.com/GeorgeKarios/karios-eut-plus/blob/main/memory/current/WRITING_STYLE.md) is the primary writing evidence. Read it when authorized and relevant, especially for applications; do not copy private facts into unrelated tasks. The [26 November owner feedback](reviews/2026-11-26-phase-2-5.md) is a dated supplement: use explicit newer corrections for the specific context, without treating them as blanket overrides. See also [Codex owner feedback](reviews/2026-11-26-phase-3-3-codex.md).
 
 ## Workflow
 1. Identify audience and exact purpose. If relevant, read the current project's rules and verified facts; never invent personal experiences, titles or qualifications.
