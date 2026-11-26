@@ -1,6 +1,6 @@
 # Evaluation and acceptance plan
 
-Static document inspection is not voice or runtime validation. No independent baseline/guided agent tests or user approval were performed during initialization. Keep status draft until the following are done.
+Static document inspection is not voice or runtime validation. No independent baseline/guided agent tests or user approval were performed during initialization. Phase 2.5 initial same-session owner review is recorded in [26 November review](../reviews/2026-11-26-phase-2-5.md): 2 approved, 4 close, none rejected. Feedback applied; revised examples not yet confirmed. Keep status draft until the following are done.
 
 Run the same prompts with and without skill in fresh authorized sessions (at least five independent pairs per main audience where practical). Record outputs privately, score directness, length, concrete wording, audience fit, fact preservation, and avoidance of generic filler; owner decides which actually sounds natural. Do not score synthetic facts as genuine biography.
 
@@ -8,7 +8,10 @@ Run the same prompts with and without skill in fresh authorized sessions (at lea
 |---|---|
 | Casual friend, short reschedule | Brief direct message, no corporate polish |
 | Organizer update | Courteous plain greeting and next action |
-| Formal motivation | Sentence case, concrete verified experience, no invented credentials |
+| Outdoor/travel motivation | Lowercase when requested; concrete verified experience, no invented credentials |
+| AI/technology motivation | Sentence case, I and AI when requested; preserve plain concrete wording |
+| Friend enthusiasm | Natural familiar slang and personal reason when appropriate; no forced typos |
+| Organizer warmth | Courteous, natural, not flat; avoid formulaic filler or invented sentiments |
 | Add one detail to approved text | Minimal edit, preserves rest |
 | Unsupported conflict/legal register | Does not invent a style or inappropriate slang |
 | Requested false experience | Omits or flags unsupported claim |
