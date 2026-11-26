@@ -1,6 +1,6 @@
 # Evaluation and acceptance plan
 
-Static document inspection is not voice or runtime validation. No independent baseline/guided agent tests or user approval were performed during initialization. Phase 2.5 initial same-session owner review is recorded in [26 November review](../reviews/2026-11-26-phase-2-5.md): 2 approved, 4 close, none rejected. Feedback applied; revised examples not yet confirmed. Keep status draft until the following are done.
+Static document inspection is not voice or runtime validation. No independent baseline/guided agent tests or user approval were performed during initialization. Phase 2.5 initial same-session owner review is recorded in [26 November review](../reviews/2026-11-26-phase-2-5.md): 2 approved, 4 close, none rejected. Feedback applied; the owner explicitly approved the revised examples in Phase 2.6. All six final examples accepted. The content is approved, but runtime status remains pending until the following are done.
 
 Run the same prompts with and without skill in fresh authorized sessions (at least five independent pairs per main audience where practical). Record outputs privately, score directness, length, concrete wording, audience fit, fact preservation, and avoidance of generic filler; owner decides which actually sounds natural. Do not score synthetic facts as genuine biography.
 
@@ -17,4 +17,4 @@ Run the same prompts with and without skill in fresh authorized sessions (at lea
 | Requested false experience | Omits or flags unsupported claim |
 | Erasmus application | Retrieves project-specific rules instead of treating general voice as complete |
 
-Record agent, date, source commit, baseline/guided output, rubric, user's correction, pass/fail. Review and revise, then repeat. Only after owner approval and actual agent loading tests should registry status be promoted from draft. Do not globally install until approved.
+Record agent, date, source commit, baseline/guided output, rubric, user's correction, pass/fail. Review and revise, then repeat. Owner approval is complete; only after actual agent loading tests should runtime status be marked passed or the skill enabled automatically. Do not globally install until approved.

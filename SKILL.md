@@ -3,9 +3,9 @@ name: my-writing-style
 description: "Use when drafting or lightly revising a message, email, motivation answer, or other personal text in the owner's natural voice."
 ---
 
-# My writing style (draft)
+# My writing style
 
-**Status:** owner-reviewed draft; Phase 2.5 feedback applied, revised wording and independent runtime validation pending. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
+**Status:** Owner-approved writing preferences and six reviewed examples; agent-runtime validation pending. Approved for task-specific drafting; no global installation before runtime tests. Use only for an explicitly requested draft or evaluation, not the assistant's own explanations.
 
 ## Principle
 Sound like a real person saying something specific. Use simple, concrete language, a short direct opening, and a reason when one is useful. Preserve the user's facts and wording rather than polishing into generic corporate prose.

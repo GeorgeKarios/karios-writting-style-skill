@@ -4,3 +4,6 @@ Source: private GeorgeKarios/karios-eut-plus, commit c0b0e79df09bddc4a15e0c26d2c
 
 ## 26 November 2026 — Phase 2.5 owner review
 The owner evaluated six assistant-generated examples in this conversation: two approved unchanged and four close with corrections. Exact feedback and owner-authored friend wording are recorded in [review](reviews/2026-11-26-phase-2-5.md). The other revised drafts are assistant-generated, not independent samples or accepted final wording. The source Erasmus guide was reread; its blob remains 51b72a88eb83ce3a39335f4124efef83dca3ee25 and was not modified. The new review is supplementary evidence, not a replacement of the primary source. No independent agent tests or global installation.
+
+## Phase 2.6 — final owner approval, 26 November 2026
+The owner explicitly stated: “I approve the revised writing examples.” This confirms revised examples 3–5; together with the owner's replacement for example 1 and prior approvals 2 and 6, all six final examples are accepted. Content approval is distinct from runtime compatibility. The original Erasmus guide remains primary evidence and unchanged. No installation or independent agent testing.
